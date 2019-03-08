@@ -37,3 +37,18 @@ In order to change these values without having the ore generation mismatch and c
 **Value:** Boolean (true / false)
 
 **Description:** If enabled, the plugin will generate a custom Regional Ores world instead of affecting the default overworld.
+
+### Util.GenerateRegionalOresWorld
+**Value:** Boolean (true / false)
+
+**Description:** If enabled, the player will automatically spawn in the custom Regional Ores world instead of the overworld. Only works if `Util.GenerateRegionalOresWorld` is true.
+
+
+### Util.UsePermissions
+**Value:** Boolean (true / false)
+
+**Description:** If enabled, the player calling a Regional Ores function will have the relevant permissions queried. Only works if another permissions plugin in installed.
+
+***
+
+## Ores
