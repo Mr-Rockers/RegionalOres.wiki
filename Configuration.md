@@ -51,4 +51,11 @@ In order to change these values without having the ore generation mismatch and c
 
 ***
 
-## Ores
+## Generation
+### Gen.Seed
+```diff
+- Do not change after initial world generation!
+```
+**Value:** Long (Big integer number.)
+
+**Description:** Sets the seed for the generator. You can leave this blank for a random seed! *(Don't worry, the seed will only be changed again if the config file is deleted or if `Gen.Seed` can no longer be recognised; once you set a value, it will no longer be reset assuming the file doesn't get corrupted.)*
