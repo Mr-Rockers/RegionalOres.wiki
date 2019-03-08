@@ -11,7 +11,6 @@
 
 <h3 align=center>Welcome to the Regional Ores CraftBukkit plugin wiki!</h3>
 
-Here, you will find everything there is to know about the plugin, including how to set it up correctly, advice for server owners and players, and the current development roadmap.
+The purpose of this plugin is to encourage players to travel longer distances in search for differing ores in order to help encourage in game barter or trade as well as giving economies more of a sense of purpose.
 
-
-The purpose of this plugin is to encourage players to travel longer distances in search for different ores, giving economies more of a purpose
+In this wiki, you will find everything there is to know about the plugin, including how to set it up correctly, advice for server owners and players, and the current development roadmap.
