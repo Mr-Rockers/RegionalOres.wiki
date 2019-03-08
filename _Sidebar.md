@@ -7,7 +7,11 @@
 ___
 # Contents
 [Main Page](https://github.com/Mr-Rockers/RegionalOres/wiki)
+
 [Getting Started]()
+
 [Advanced Config]()
+
 [Roadmap]()
+
 [Report A Bug](https://github.com/Mr-Rockers/RegionalOres/issues)
