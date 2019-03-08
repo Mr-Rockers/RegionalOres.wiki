@@ -18,3 +18,5 @@ With Vanilla Minecraft, ores are dispersed according to y-height level and "rand
 ![Screenshot](https://raw.githubusercontent.com/Mr-Rockers/RegionalOres/master/wiki_content/Screenshot_1.png)
 
 In this wiki, you will find everything there is to know about the plugin, including how to set it up correctly, advice for server owners and players, and the current development roadmap.
+
+
