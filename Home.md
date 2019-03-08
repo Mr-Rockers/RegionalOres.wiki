@@ -21,7 +21,7 @@ This wiki may seem daunting, but once you get to grips with the very basic comma
 
 ### Custom Generation
 ![Screenshot of custom ore generation at work.](https://raw.githubusercontent.com/Mr-Rockers/RegionalOres/master/wiki_content/Screenshot_1.png)
-Ores spawn according to the aforementioned "simplex" noise generation. Just like normal Minecraft world terrain, this is seed based. The seed can be randomly generated or can be set manually. You can determine which ores get removed from default generation, which blocks can be added to the new ore generation, and can even alter the generation system itself to a certain extent. See the [Configuration](.) page for more details.
+Ores spawn according to the aforementioned "simplex" noise generation. Just like normal Minecraft world terrain, this is seed based. The seed can be randomly generated or can be set manually. You can determine which ores get removed from default generation, which blocks can be added to the new ore generation, and can alter the generation system itself to a certain extent. You could add even add wet sponges to the ore generation pool if you really wanted to! See the [Configuration](.) page for more details.
 
 ### Oremap
 ![Screenshot of the ore map.](https://raw.githubusercontent.com/Mr-Rockers/RegionalOres/master/wiki_content/Screenshot_2.png)
