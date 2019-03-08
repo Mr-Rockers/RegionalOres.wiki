@@ -10,11 +10,30 @@
 
 While most every aspect of this plugin can be altered or changed through the configuration file. The default values were written with low-population faction economy / towny servers in mind, so balancing may need to be adjusted depending on your situation. Despite this, please do not feel as if you need to completely overhaul the configuration if it is not necessary.
 
-**All generation and certain Utility values should *not* be edited *after* the specified Regional Ore world has been generated. Values that shouldn't be edited after world generation will be noted in this wiki with the following:**
-```diff
-- Do not run after initial world generation!
+***
+
+## About this page
+
+Configuration points will be referred to from this point forward in their "flat" form. For example, where the `config.yml` may refer to the map scale as:
+```yaml
+Map:
+  Scale: --
 ```
+This will now simply be referred to as `Map.Scale`
+
+**All `Generation` and certain `Utility` values should *not* be edited *after* the specified Regional Ore world has been generated. Values that shouldn't be edited after world generation will be noted in this wiki with the following:**
+```diff
+- Do not change after initial world generation!
+```
+In order to change these values without having the ore generation mismatch and change, the specified Regional Ore world would need to be deleted and regenerated.
 
 ***
 
 ## Utility
+### Util.GenerateRegionalOresWorld
+```diff
+- Do not change after initial world generation!
+```
+**Value:** Boolean (true / false)
+
+**Description:** If enabled, the plugin will generate a custom Regional Ores world instead of affecting the default overworld.
