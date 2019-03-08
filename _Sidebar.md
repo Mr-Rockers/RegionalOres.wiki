@@ -6,4 +6,4 @@
 [View all versions.](https://github.com/Mr-Rockers/RegionalOres/tree/master/_versions)
 ___
 # Contents
-[Home](https://github.com/Mr-Rockers/RegionalOres/wiki)
+[Main Page](https://github.com/Mr-Rockers/RegionalOres/wiki)
