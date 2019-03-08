@@ -8,7 +8,12 @@
 </tr>
 </table>
 
-While most every aspect of this plugin can be altered or changed through the configuration file. The default values were written with low-population faction economy / towny servers in mind, so balancing may need to be altered depending on your situation. Despite this, please do not feel as if you need to completely overhaul the configuration if it is not necessary.
+While most every aspect of this plugin can be altered or changed through the configuration file. The default values were written with low-population faction economy / towny servers in mind, so balancing may need to be adjusted depending on your situation. Despite this, please do not feel as if you need to completely overhaul the configuration if it is not necessary.
+
+**All generation and certain Utility values should *not* be edited *after* the specified Regional Ore world has been generated. Values that shouldn't be edited after world generation will be noted in this wiki with the following:**
+```diff
+- Do not run after initial world generation!
+```
 
 ***
 
