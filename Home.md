@@ -11,6 +11,10 @@
 
 <h3 align=center>Welcome to the Regional Ores CraftBukkit plugin wiki!</h3>
 
-The purpose of this plugin is to encourage players to travel longer distances in search for differing ores in order to help encourage in game barter or trade as well as giving economies more of a sense of purpose.
+The purpose of this plugin is to encourage players to travel longer distances in search for different ores in order to help encourage in game barter or trade as well as giving economies more of a sense of purpose.
+
+With Vanilla Minecraft, ores are dispersed according to y-height level and "random chance" with a slight bias according to the biome you are in. This plugin overwrites that, in a sense, and redistributes these ores using a seed based regional system with the use of Minecraft's internet "simplex" noise generation.
+
+![Screenshot](https://raw.githubusercontent.com/Mr-Rockers/RegionalOres/master/2019-03-08_00.25.54.png)
 
 In this wiki, you will find everything there is to know about the plugin, including how to set it up correctly, advice for server owners and players, and the current development roadmap.
