@@ -10,7 +10,7 @@ ___
 
 [Getting Started](https://github.com/Mr-Rockers/RegionalOres/wiki/Getting-Started) (Read this first!)
 
-[Configuration]()
+[Configuration](https://github.com/Mr-Rockers/RegionalOres/wiki/Configuration)
 
 [Commands / Permissions]()
 
