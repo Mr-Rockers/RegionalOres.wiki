@@ -56,6 +56,52 @@ In order to change these values without having the ore generation mismatch and c
 ```diff
 - Do not change after initial world generation!
 ```
-**Value:** Long (Big integer number.)
+**Value:** Long (64 bit integer number. Within ±9,223,372,036,854,775,807.)
 
 **Description:** Sets the seed for the generator. You can leave this blank for a random seed! *(Don't worry, the seed will only be changed again if the config file is deleted or if `Gen.Seed` can no longer be recognised; once you set a value, it will no longer be reset assuming the file doesn't get corrupted.)*
+
+### Gen.Scale
+```diff
+- Do not change after initial world generation!
+```
+**Value:** Double (Decimal number.)
+
+**Description:** Sets the scale for the generator. A larger scale will means the ore generation will be "zoomed in" and will take a player longer to obtain different resources. Setting this too large could discourage players searching for resources.
+
+### Gen.Ores.ToRemove
+```diff
+- Do not change after initial world generation!
+```
+**Value:** List. See Gen.Ores.ToRemove.MATERIAL.
+
+**Description:** Container for Gen.Ores.ToRemove.MATERIAL. A list of values to be _removed_ from the specified Regional Ores world. You can add as many of these as you require.
+
+
+### Gen.Ores.ToRemove.MATERIAL
+```diff
+- Do not change after initial world generation!
+```
+**Name:** The material to remove from the specified Regional Ores world to replace with values under Gen.Ores.ToReplace. Selecting an item material will cause the server to become unstable or potentially crash. (See [Bukkit Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for reference.)
+
+**Value:** Boolean (true / false)
+
+**Description:** If enabled, material will be checked against and replaced with the relevant Gen.Ores.ToReplace.MATERIAL based on its location in the world. If disabled, these checks are ignored and it will not be replaced.
+
+### Gen.Ores.ToReplace
+```diff
+- Do not change after initial world generation!
+```
+**Value:** List. See Gen.Ores.ToReplace.MATERIAL.
+
+**Description:** Container for Gen.Ores.ToReplace.MATERIAL. A list of values to be _added_ to the specified Regional Ores world, replacing those in Gen.Ores.ToRemove. You can add as many of these as you require.
+
+
+### Gen.Ores.ToReplace.MATERIAL
+```diff
+- Do not change after initial world generation!
+```
+**Name:** The material to add to the specified Regional Ores world, replacing those under Gen.Ores.ToRemove. Selecting an item material will cause the server to become unstable or potentially crash. (See [Bukkit Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for reference.)
+
+**Value:** Integer
+
+**Description:** If enabled, material will be checked against and replaced with the relevant Gen.Ores.ToReplace.MATERIAL based on its location in the world. If disabled, these checks are ignored and it will not be replaced.
