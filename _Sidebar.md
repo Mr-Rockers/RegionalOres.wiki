@@ -12,6 +12,8 @@ ___
 
 [Configuration]()
 
+[Commands / Permissions]()
+
 [Roadmap]()
 
 [Report a Bug](https://github.com/Mr-Rockers/RegionalOres/issues)
