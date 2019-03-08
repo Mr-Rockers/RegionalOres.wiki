@@ -6,29 +6,15 @@
 </tr>
 
 <tr>
-<th>Contents</th>
+<th></th>
 <th></th>
 <th>Release: v0.1 INDEV</th>
 </tr>
+</table>
 
-<tr>
-<th align=left valign=top>
-<p> </p>
-<p>Home</p>
-<a href="https://www.w3schools.com">Getting Started</a>
-</th>
-
-<th align=left valign=top>
 <h3 align=center>Welcome to the Regional Ores CraftBukkit plugin wiki!</h3>
-<body>
+
 Here, you will find everything there is to know about the plugin, including how to set it up correctly, advice for server owners and players, and the current development roadmap.
 
-The purpose of this plugin is to encourage players to travel longer distances in search for different ores, giving economies more of a purpose
-</body>
-</th>
 
-</tr>
-</table>
-<hr>
-</hr>
-Created by Lyes Oussaiden as "OneMerryMile" "Bharheinn" "Mr-Rockers" (2019)
+The purpose of this plugin is to encourage players to travel longer distances in search for different ores, giving economies more of a purpose
