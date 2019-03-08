@@ -1,5 +1,7 @@
 # Downloads
-
+```diff
+- Please make sure you have read the "Getting Started" page listed under "Contents" below!
+```
 ### CraftBukkit 1.13.2
 (Latest) [RegionalOres v0.1 INDEV](https://github.com/Mr-Rockers/RegionalOres/raw/master/_versions/RegionalOres%20v0.1%20INDEV.jar)
 
@@ -10,8 +12,8 @@ ___
 
 [Getting Started]()
 
-[Advanced Config]()
+[Configuration]()
 
 [Roadmap]()
 
-[Report a bug.](https://github.com/Mr-Rockers/RegionalOres/issues)
+[Report a Bug](https://github.com/Mr-Rockers/RegionalOres/issues)
