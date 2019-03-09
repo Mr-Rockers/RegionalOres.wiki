@@ -29,6 +29,8 @@ While most every aspect of this plugin can be altered or changed through the con
 
 **Oremap**
 * [Map.Scale](#mapscale)
+* [Map.Color](#mapcolor)
+* [Map.Color.Infobox](#mapcolorinfobox)
 
 **Miscellenous**
 * [About This Page](#about-this-page)
@@ -151,6 +153,18 @@ _Please note that this list is hardcoded and cannot be changed without recompili
 **Value:** Integer (Within -2,147,483,648 and 2,147,483,647.)
 
 **Description:** Sets the oremap scale. A scale of 1 would mean that each pixel on the oremap represents 1 block in the world. For reference, Minecraft maps are 128x128 pixels in size, so a scale of 1 would represent 64 blocks *around* the player. For larger `Gen.Scale` values, you might want to increase the `Map.Scale` value.
+
+### Map.Color
+
+**Value:** List
+
+**Description:** Used to customise the colors of the Oremap. Please note that these values are _completely different_ to chat colour values and make reference to Minecraft's map colours. See [MinecraftWiki's 1.12 Map Color Table](https://minecraft.gamepedia.com/Map_item_format#1.12_Color_Table) for reference.
+
+### Map.Color.Infobox
+
+![MapColor Infobar Example](https://github.com/Mr-Rockers/RegionalOres/raw/master/wiki_content/mapColorInfobar.gif)
+
+**Value:** Integer, _represented internally as a Byte._ (Refer to [MinecraftWiki's 1.12 Map Color Table](https://minecraft.gamepedia.com/Map_item_format#1.12_Color_Table).)
 
 ***
 
