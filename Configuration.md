@@ -111,7 +111,10 @@ In order to change these values without having the ore generation mismatch and c
 * Any item material.
 * Any block which isn't solid. (This is to stop things like chests from spawning in mass droves. I know someone out there's gonna do it. Don't come crying to me when you quite literally brick your world.)
 * REDSTONE_WIRE
-* Any rails.
+* ACTIVATOR_RAIL
+* DETECTOR_RAIL
+* POWERED_RAIL
+* RAIL
 
 **Value:** Integer (Within -2,147,483,648 and 2,147,483,647. Setting a value lower than zero will result it in being set to zero, subsequently removing the ore from the ores to be replaced.)
 
