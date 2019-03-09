@@ -14,9 +14,13 @@ While most every aspect of this plugin can be altered or changed through the con
 
 <h1 align=center>Index</h1>
 
-|Utility|Generation|Oremap|General|
+|<h2>Utility</h2>|<h2>Generation</h2>|<h2>Oremap</h2>|<h2>General</h2>|
 |---|---|---|---|
-|[Util.GenerateRegionalOresWorld](#utilgenerateregionaloresworld)
+|[Util.GenerateRegionalOresWorld](#utilgenerateregionaloresworld)|[Gen.Seed](#genseed)||[About This Page](#about-this-page)|
+|[Util.SpawnInRegionalOresWorld](#utilspawninregionaloresworld)|[Gen.Ores.ToRemove](#genorestoremove)||[Calculating Ore Precedence](#calculating-ore-precedence)|
+|[Util.UsePermissions](#utilusepermissions)|[Gen.Ores.ToRemove.MATERIAL](#genorestoremovematerial)|||
+||[Gen.Ores.ToReplace](#genorestoreplace)|||
+||[Gen.Ores.ToReplace.MATERIAL](#genorestoreplacematerial)|||
 
 ***
 
