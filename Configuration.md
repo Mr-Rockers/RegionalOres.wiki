@@ -81,7 +81,7 @@ In order to change these values without having the ore generation mismatch and c
 ```diff
 - Do not change after initial world generation!
 ```
-**Name:** The material to remove from the specified Regional Ores world to replace with values under Gen.Ores.ToReplace. Selecting an item material will cause the server to become unstable or potentially crash. (See [Bukkit Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for reference.)
+**Name:** The material to remove from the specified Regional Ores world to replace with values under Gen.Ores.ToReplace. See [Bukkit Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for reference. (Selecting an item material will cause the server to become unstable or potentially crash.)
 
 **Value:** Boolean (true / false)
 
@@ -100,7 +100,7 @@ In order to change these values without having the ore generation mismatch and c
 ```diff
 - Do not change after initial world generation!
 ```
-**Name:** The material to add to the specified Regional Ores world, replacing those under Gen.Ores.ToRemove. Selecting an item material will cause the server to become unstable or potentially crash. (See [Bukkit Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for reference.)
+**Name:** The material to add to the specified Regional Ores world, replacing those under Gen.Ores.ToRemove. See [Bukkit Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for reference. (Selecting an item material will cause the server to become unstable or potentially crash.)
 
 **Value:** Integer (Within -2,147,483,648 and 2,147,483,647. Setting a value lower than zero will result it in being set to zero, subsequently removing the ore from the ores to be replaced.)
 
