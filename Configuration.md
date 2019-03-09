@@ -8,20 +8,28 @@
 </tr>
 </table>
 
-While most every aspect of this plugin can be altered or changed through the configuration file. The default values were written with low-population faction economy / towny servers in mind, so balancing may need to be adjusted depending on your situation. Despite this, please do not feel as if you need to completely overhaul the configuration if it is not necessary.
+While most every aspect of this plugin can be altered or changed through the configuration file. The default values were written with low-population faction economy / towny servers in mind, so balancing may need to be adjusted depending on your situation. Despite this, please do not feel as if you need to completely overhaul the configuration if it is not necessary to do so.
 
 ***
 
 ## Index
 
-|Utility|Generation|Oremap|General|
-|---|---|---|---|
-|[Util.GenerateRegionalOresWorld](#utilgenerateregionaloresworld)|[Gen.Seed](#genseed)||[About This Page](#about-this-page)|
-|[Util.SpawnInRegionalOresWorld](#utilspawninregionaloresworld)|[Gen.Scale](#genscale)||[Calculating Ore Precedence](#calculating-ore-precedence)|
-|[Util.UsePermissions](#utilusepermissions)|[Gen.Ores.ToRemove](#genorestoremove)|||
-||[Gen.Ores.ToRemove.MATERIAL](#genorestoremovematerial)|||
-||[Gen.Ores.ToReplace](#genorestoreplace)|||
-||[Gen.Ores.ToReplace.MATERIAL](#genorestoreplacematerial)|||
+**Utility**
+* [Util.GenerateRegionalOresWorld](#utilgenerateregionaloresworld)
+* [Util.SpawnInRegionalOresWorld](#utilspawninregionaloresworld)
+* [Util.UsePermissions](#utilusepermissions)
+
+**Generation**
+* [Gen.Seed](#genseed)
+* [Gen.Scale](#genscale)
+* [Gen.Ores.ToRemove](#genorestoremove)
+* [Gen.Ores.ToRemove.MATERIAL](#genorestoremovematerial)
+* [Gen.Ores.ToReplace](#genorestoreplace)
+* [Gen.Ores.ToReplace.MATERIAL](#genorestoreplacematerial)
+
+**Miscellenous**
+* [About This Page](#about-this-page)
+* [Calculating Ore Precedence](#calculating-ore-precedence)
 
 ***
 
