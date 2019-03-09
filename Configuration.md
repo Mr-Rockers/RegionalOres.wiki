@@ -25,7 +25,7 @@ This will now simply be referred to as `Map.Scale`
 ```diff
 - Do not change after initial world generation!
 ```
-In order to change these values without having the ore generation mismatch and change, the specified Regional Ore world would need to be deleted and regenerated.
+In order to change these values without having the ore generation mismatch and change, the specified Regional Ore world would need to be deleted and regenerated for the plugin to function correctly.
 
 ***
 
@@ -81,7 +81,12 @@ In order to change these values without having the ore generation mismatch and c
 ```diff
 - Do not change after initial world generation!
 ```
-**Name:** The material to remove from the specified Regional Ores world to replace with values under Gen.Ores.ToReplace. See [Bukkit Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for reference. (Selecting an item material will cause the server to become unstable or potentially crash.)
+**Name:** The material to remove from the specified Regional Ores world to replace with values under Gen.Ores.ToReplace. See [Bukkit Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for reference. (Selecting a blacklisted material will cause the material to be ignored.)
+
+**Name Blacklist:**
+* Any item material.
+* AIR
+* CAVE_AIR
 
 **Value:** Boolean (true / false)
 
@@ -100,7 +105,13 @@ In order to change these values without having the ore generation mismatch and c
 ```diff
 - Do not change after initial world generation!
 ```
-**Name:** The material to add to the specified Regional Ores world, replacing those under Gen.Ores.ToRemove. See [Bukkit Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for reference. (Selecting an item material will cause the server to become unstable or potentially crash.)
+**Name:** The material to add to the specified Regional Ores world, replacing those under Gen.Ores.ToRemove. See [Bukkit Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for reference. (Selecting a blacklisted material will cause the material to be ignored.)
+
+**Name Blacklist:**
+* Any item material.
+* Any block which isn't solid. (This is to stop things like chests from spawning in mass droves. I know someone out there's gonna do it. Don't come crying to me when you quite literally brick your world.)
+* REDSTONE_WIRE
+* Any rails.
 
 **Value:** Integer (Within -2,147,483,648 and 2,147,483,647. Setting a value lower than zero will result it in being set to zero, subsequently removing the ore from the ores to be replaced.)
 
