@@ -12,6 +12,20 @@ While most every aspect of this plugin can be altered or changed through the con
 
 ***
 
+<h1 align=center>Index</h1>
+<table style="width:100%">
+<tr>
+<th><h2>Utility</h2></th>
+<th><h2>Generation</h2></th>
+<th><h2>Oremap</h2></th>
+<th><h2>Other</h2></th>
+</tr>
+
+<tr>
+<th><a href src="#about-this-page">About this page</a href></th>
+</tr>
+</table>
+
 ***
 ## About this page
 
