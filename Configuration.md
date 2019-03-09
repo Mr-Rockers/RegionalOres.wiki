@@ -22,7 +22,7 @@ While most every aspect of this plugin can be altered or changed through the con
 </tr>
 
 <tr>
-<th><a href src="#about-this-page">About this page</a href></th>
+<th><a href src="https://github.com/Mr-Rockers/RegionalOres/wiki/Configuration#about-this-page">About this page</a href></th>
 </tr>
 </table>
 
