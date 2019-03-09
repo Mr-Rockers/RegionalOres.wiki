@@ -102,6 +102,111 @@ In order to change these values without having the ore generation mismatch and c
 ```
 **Name:** The material to add to the specified Regional Ores world, replacing those under Gen.Ores.ToRemove. Selecting an item material will cause the server to become unstable or potentially crash. (See [Bukkit Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for reference.)
 
-**Value:** Integer
+**Value:** Integer (Within -2,147,483,648 and 2,147,483,647. Setting a value lower than zero will result it in being set to zero, subsequently removing the ore from the ores to be replaced.)
 
-**Description:** If enabled, material will be checked against and replaced with the relevant Gen.Ores.ToReplace.MATERIAL based on its location in the world. If disabled, these checks are ignored and it will not be replaced.
+**Description:** The data value here is the "Ore Precedence" and is incredibly important in determining how frequently the ore appears in the world. See [Calculating Ore Precedence](#calculating-ore-precedence).
+
+***
+
+## Calculating Ore Precedence
+
+This section does seem complicated at first glance, but it truly isn't. Just some basic percentage math.
+
+Ore Precedence is, _for the sake of simplifying things_, the percentage "chance" that an ore will appear.
+
+The bigger the number, the more it will appear (when compared to the rest of the numbers.)
+
+On the flip side, the smaller the number, the less it will appear (when compared to the rest of the numbers.) Any number equal to or below zero will discount that ore from being added to the ore pool.
+
+For instance:
+```yaml
+  ToReplace:
+    REDSTONE_ORE: 2
+    IRON_ORE: 5
+    COAL_ORE: 50
+    GOLD_ORE: 1
+```
+
+As the material COAL_ORE is _significantly_ greater than the other materials, it will spawn _significantly_ greater quantities.
+
+To _accurately_ calculate the Ore Precedence, a little bit information is required about how these "chances" are calculated.
+
+### Understanding Ore Precedence
+
+Just how percentages work from "a value out of 100", Ore Precedence works from "a value out of the total ore precedence."
+
+Consider this example.
+
+```yaml
+  ToReplace:
+    REDSTONE_ORE: 25
+    IRON_ORE: 25
+    COAL_ORE: 50
+```
+
+First, the **total** ore precedence is calculated. So, that's 25+25+50 = 100.
+
+Next, the chance of an ore spawning is calculated by dividing an ore's precedence by the total precedence. Therefore, REDSTONE_ORE's "chance" of spawning is calculated as such. 25 / 100 = 0.25, a 25% "chance" of spawning.
+
+Here's another example.
+```yaml
+  ToReplace:
+    REDSTONE_ORE: 25
+    IRON_ORE: 25
+    COAL_ORE: 50
+    EMERALD_ORE: 3
+```
+
+Total ore precedence = 25+25+50+3 = 103.
+
+EMERALD_ORE = 3 / 103 = 0.0291, a 2.91% "chance."
+
+COAL_ORE = 50 / 103 = 0.4854, a 48.54% "chance."
+
+While you wouldn't want to accurately calculate each ore to determine how often it will spawn, knowing how it is calculated will help you make more informed decisions when it comes to balancing instead of throwing numbers at it completely at random and seeing what sticks. Even still, due to how the values are sorted internally and the nature of Simplex noise, our percentage calculations will never be the most accurate.
+
+### Understanding Regional Ores Generation
+**Please note that you most definitely do not need to know this to calculate the precedence. It is only for those who are interested in how the generation system works.**
+
+The noise generation system produces a value between 0 and 1 for each block location. Each "To Replace" ore is first sorted internally by name and is selected based on a number range that fits within this 0 to 1 - our ore precedence "accurate percentage; current precedence / total precedence". If you're confused, don't worry: you're not the first. 
+
+Let's consider the simple ore precedence set up from the _Understanding Ore Precedence_ section.
+
+```yaml
+  ToReplace:
+    REDSTONE_ORE: 25
+    IRON_ORE: 25
+    COAL_ORE: 50
+```
+
+First, each precedence would be calculated.
+
+|Material|Precedence|
+|--------|----------|
+|Redstone Ore|0.25|
+|Iron Ore|0.25|
+|Coal Ore|0.5|
+
+Along side this, the ore material names are sorted alphabetically. (I do this so that there's some kind of standard for this system. It's rather arbitrary, but it does the job and gives the generation a little bit of spicy flavour. Sriracha and such like.)
+
+|Material|Precedence|
+|--------|----------|
+|Coal Ore|0.5|
+|Iron Ore|0.25|
+|Redstone Ore|0.25|
+
+Ranges for each ore are calculated based on their order.
+
+|Material|Precedence Range|
+|--------|----------|
+|Coal Ore|0.0, 0.5|
+|Iron Ore|0.5, 0.75|
+|Redstone Ore|0.75, 1.0|
+
+Now, when the Simplex noise generator generates a value, the value will always output a number between 0 and 1.
+
+If the noise generator generates 0.3444512. With reference to the table above, we know that Coal Ore would be selected for that point in the world.
+
+Again, if the noise generator generates 0.67792325, Iron Ore would be selected.
+
+In essence, that is how Regional Ores' generation works behind the scenes.
