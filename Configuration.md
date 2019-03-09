@@ -203,10 +203,12 @@ Ranges for each ore are calculated based on their order.
 |Iron Ore|0.5, 0.75|
 |Redstone Ore|0.75, 1.0|
 
-Now, when the Simplex noise generator generates a value, the value will always output a number between 0 and 1.
+When the Simplex noise generator generates a value, the value will always output a number between 0 and 1.
 
 If the noise generator generates 0.3444512. With reference to the table above, we know that Coal Ore would be selected for that point in the world.
 
 Again, if the noise generator generates 0.67792325, Iron Ore would be selected.
 
-In essence, that is how Regional Ores' generation works behind the scenes.
+In essence, that is how Regional Ores' generation works behind the scenes. All of my code is actually piggybacking off of Minecraft's internal noise generation code.
+
+[Here's a little something](https://en.wikipedia.org/wiki/Simplex_noise) if you're still curious about how Minecraft's Simplex noise generation works. For reference, I'm making use of 2D Simplex noise generation.
