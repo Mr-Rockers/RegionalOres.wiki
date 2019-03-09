@@ -14,9 +14,9 @@ While most every aspect of this plugin can be altered or changed through the con
 
 <h1 align=center>Index</h1>
 
-|hi|how are ya|
-|---|---|
-|[lol](about-this-page)|lol|
+|Utility|Generation|Oremap|General|
+|---|---|---|---|
+|[Util.GenerateRegionalOresWorld](#utilgenerateregionaloresworld)
 
 ***
 
@@ -47,7 +47,7 @@ In order to change these values without having the ore generation mismatch and c
 
 **Description:** If enabled, the plugin will generate a custom Regional Ores world instead of affecting the default overworld.
 
-### Util.GenerateRegionalOresWorld
+### Util.SpawnInRegionalOresWorld
 **Value:** Boolean (true / false)
 
 **Description:** If enabled, the player will automatically spawn in the custom Regional Ores world instead of the overworld. Only works if `Util.GenerateRegionalOresWorld` is true.
