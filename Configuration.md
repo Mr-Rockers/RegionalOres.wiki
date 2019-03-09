@@ -14,7 +14,7 @@ While most every aspect of this plugin can be altered or changed through the con
 
 <h1 align=center>Index</h1>
 
-|<h2>Utility</h2>|<h2>Generation</h2>|<h2>Oremap</h2>|<h2>General</h2>|
+|<h3>Utility</h3>|<h3>Generation</h3>|<h3>Oremap</h3>|<h3>General</h3>|
 |---|---|---|---|
 |[Util.GenerateRegionalOresWorld](#utilgenerateregionaloresworld)|[Gen.Seed](#genseed)||[About This Page](#about-this-page)|
 |[Util.SpawnInRegionalOresWorld](#utilspawninregionaloresworld)|[Gen.Ores.ToRemove](#genorestoremove)||[Calculating Ore Precedence](#calculating-ore-precedence)|
