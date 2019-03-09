@@ -1,7 +1,7 @@
 # Downloads
 
 ### CraftBukkit 1.13.2
-(Latest) [RegionalOres v1 INDEV](https://github.com/Mr-Rockers/RegionalOres/raw/master/_versions/RegionalOres%20v0.1%20INDEV.jar)
+(Latest) [RegionalOres v1 INDEV](https://github.com/Mr-Rockers/RegionalOres/raw/master/_versions/RegionalOres%20v1%20INDEV.jar)
 
 [_View all versions._](https://github.com/Mr-Rockers/RegionalOres/tree/master/_versions)
 ___
