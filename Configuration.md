@@ -12,9 +12,9 @@ While most every aspect of this plugin can be altered or changed through the con
 
 ***
 
-<h1 align=center>Index</h1>
+## Index
 
-|<h3>Utility</h3>|<h3>Generation</h3>|<h3>Oremap</h3>|<h3>General</h3>|
+|Utility|Generation|Oremap|General|
 |---|---|---|---|
 |[Util.GenerateRegionalOresWorld](#utilgenerateregionaloresworld)|[Gen.Seed](#genseed)||[About This Page](#about-this-page)|
 |[Util.SpawnInRegionalOresWorld](#utilspawninregionaloresworld)|[Gen.Scale](#genscale)||[Calculating Ore Precedence](#calculating-ore-precedence)|
