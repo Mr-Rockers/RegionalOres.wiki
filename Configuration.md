@@ -27,6 +27,8 @@ While most every aspect of this plugin can be altered or changed through the con
 </table>
 
 ***
+[About this page](#about-this-page)
+
 ## About this page
 
 Configuration points will be referred to from this point forward in their "flat" form. For example, the `config.yml` may refer to the map scale as:
