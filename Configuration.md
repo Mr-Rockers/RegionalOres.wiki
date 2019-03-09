@@ -85,7 +85,7 @@ In order to change these values without having the ore generation mismatch and c
 
 **Name Blacklist:**
 * Any item material.
-* Any air.
+* Any air material.
 _Please note that this list is hardcoded and cannot be changed without recompiling the plugin._
 
 **Value:** Boolean (true / false)
@@ -109,9 +109,10 @@ _Please note that this list is hardcoded and cannot be changed without recompili
 
 **Name Blacklist:**
 * Any item material.
-* Any block which isn't solid. (This is to stop things like chests from spawning in mass droves. I know someone out there's gonna do it. Don't come crying to me when you quite literally brick your world.)
-* Any rail.
+* Any block material which isn't solid. (This is to stop things like chests from spawning in mass droves. I know someone out there's gonna do it. Don't come crying to me when you quite literally brick your world.)
+* Any rail material.
 * REDSTONE_WIRE
+
 _Please note that this list is hardcoded and cannot be changed without recompiling the plugin._
 
 **Value:** Integer (Within -2,147,483,648 and 2,147,483,647. Setting a value lower than zero will result it in being set to zero, subsequently removing the ore from the ores to be replaced.)
