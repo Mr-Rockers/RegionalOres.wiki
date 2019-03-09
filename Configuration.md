@@ -31,6 +31,7 @@ While most every aspect of this plugin can be altered or changed through the con
 * [Map.Scale](#mapscale)
 * [Map.Color](#mapcolor)
 * [Map.Color.Infobox](#mapcolorinfobox)
+* [Map.Color.Outline](#mapcoloroutline)
 
 **Miscellenous**
 * [About This Page](#about-this-page)
@@ -163,6 +164,12 @@ _Please note that this list is hardcoded and cannot be changed without recompili
 ### Map.Color.Infobox
 
 ![MapColor Infobar Example](https://github.com/Mr-Rockers/RegionalOres/raw/master/wiki_content/mapColorInfobar.gif)
+
+**Value:** Integer, _represented internally as a Byte._ (Refer to [MinecraftWiki's 1.12 Map Color Table](https://minecraft.gamepedia.com/Map_item_format#1.12_Color_Table).)
+
+### Map.Color.Outline
+
+![MapColor Outline Example](https://github.com/Mr-Rockers/RegionalOres/raw/master/wiki_content/mapColorOutline.gif)
 
 **Value:** Integer, _represented internally as a Byte._ (Refer to [MinecraftWiki's 1.12 Map Color Table](https://minecraft.gamepedia.com/Map_item_format#1.12_Color_Table).)
 
