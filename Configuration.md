@@ -27,6 +27,9 @@ While most every aspect of this plugin can be altered or changed through the con
 * [Gen.Ores.ToReplace](#genorestoreplace)
 * [Gen.Ores.ToReplace.MATERIAL](#genorestoreplacematerial)
 
+**Oremap**
+* [Map.Scale](#mapscale)
+
 **Miscellenous**
 * [About This Page](#about-this-page)
 * [Calculating Ore Precedence](#calculating-ore-precedence)
@@ -139,6 +142,15 @@ _Please note that this list is hardcoded and cannot be changed without recompili
 **Value:** Integer (Within -2,147,483,648 and 2,147,483,647. Setting a value lower than zero will result it in being set to zero, subsequently removing the ore from the ores to be replaced.)
 
 **Description:** The data value here is the "Ore Precedence" and is incredibly important in determining how frequently the ore appears in the world. See [Calculating Ore Precedence](#calculating-ore-precedence).
+
+***
+
+## Oremap
+### Map.Scale
+
+**Value:** Integer (Within -2,147,483,648 and 2,147,483,647.)
+
+**Description:** Sets the oremap scale. A scale of 1 would mean that each pixel on the oremap represents 1 block in the world. For reference, Minecraft maps are 128x128 pixels in size, so a scale of 1 would represent 64 blocks *around* the player. For larger `Gen.Scale` values, you might want to increase the `Map.Scale` value.
 
 ***
 
