@@ -32,6 +32,8 @@ While most every aspect of this plugin can be altered or changed through the con
 * [Map.Color](#mapcolor)
 * [Map.Color.Infobox](#mapcolorinfobox)
 * [Map.Color.Outline](#mapcoloroutline)
+* [Map.Color.Ores](#mapcolorores)
+* [Map.Color.Ores.MATERIAL](#mapcolororesmaterial)
 
 **Miscellenous**
 * [About This Page](#about-this-page)
@@ -131,7 +133,11 @@ _Please note that this list is hardcoded and cannot be changed without recompili
 ### Gen.Ores.ToReplace.MATERIAL
 ```diff
 - Do not change after initial world generation!
++ Must add a corresponding Map.Color.Ores.MATERIAL color to show correctly in the Oremap.
++ Failure to do so will result in a horrendous pink colour being shown in the map.
 ```
+See [Map.Color.Ores](#mapcolorores).
+
 **Name:** The material to add to the specified Regional Ores world, replacing those under Gen.Ores.ToRemove. See [Bukkit Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for reference. (Selecting a blacklisted material will cause the material to be ignored.)
 
 **Name Blacklist:**
@@ -157,7 +163,7 @@ _Please note that this list is hardcoded and cannot be changed without recompili
 
 ### Map.Color
 
-**Value:** List
+**Value:** List.
 
 **Description:** Used to customise the colors of the Oremap. Please note that these values are _completely different_ to chat colour values and make reference to Minecraft's map colours. See [MinecraftWiki's 1.12 Map Color Table](https://minecraft.gamepedia.com/Map_item_format#1.12_Color_Table) for reference.
 
@@ -170,6 +176,19 @@ _Please note that this list is hardcoded and cannot be changed without recompili
 ### Map.Color.Outline
 
 ![MapColor Outline Example](https://github.com/Mr-Rockers/RegionalOres/raw/master/wiki_content/mapColorOutline.gif)
+
+**Value:** Integer, _represented internally as a Byte._ (Refer to [MinecraftWiki's 1.12 Map Color Table](https://minecraft.gamepedia.com/Map_item_format#1.12_Color_Table).)
+
+### Map.Color.Ores
+**Value:** List. See Map.Color.Ores.MATERIAL.
+
+**Description:** Container for Map.Color.Ores.MATERIAL. A list of colour values to represent ores distributed throughout the specified Regional Ores world. You can add as many of these as you require, although only ores that are registered with Gen.Ores.ToReplace will be counted. **Each Gen.Ores.ToReplace.MATERIAL should have a corresponding Map.Color.Ores.MATERIAL!**
+
+### Map.Color.Ores.MATERIAL
+
+![MapColor Ores Example](https://github.com/Mr-Rockers/RegionalOres/raw/master/wiki_content/mapColorOreRegion.gif)
+
+**Name:** The material to represent the ore distributed in the specified Regional Ores world in the Oremap. See [Bukkit Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for reference. (Should correspond to a value in Gen.Ores.ToReplace.)
 
 **Value:** Integer, _represented internally as a Byte._ (Refer to [MinecraftWiki's 1.12 Map Color Table](https://minecraft.gamepedia.com/Map_item_format#1.12_Color_Table).)
 
