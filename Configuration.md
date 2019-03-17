@@ -34,6 +34,9 @@ While most every aspect of this plugin can be altered or changed through the con
 * [Map.Color.Outline](#mapcoloroutline)
 * [Map.Color.Ores](#mapcolorores)
 * [Map.Color.Ores.MATERIAL](#mapcolororesmaterial)
+* [Map.Language.CurrentRegion](#maplanguagecurrentregion)
+* [Map.Language.Ores](#maplanguageores)
+* [Map.Language.Ores.MATERIAL](#maplanguageoresmaterial)
 
 **Miscellenous**
 * [About This Page](#about-this-page)
@@ -68,9 +71,9 @@ In order to change these values without having the ore generation mismatch and c
 ```diff
 - Do not change after initial world generation!
 ```
-**Value:** String (World Name. If, for some odd reason, your world name is composed of multiple words seperated with a space, you will need to encapsulate the world name with speech marks. For instance, "a world". To my knowledge, it shouldn't normally be possible for worlds to be created like this. Just a heads-up for compatibility's sake.)
+**Value:** String
 
-**Description:** Sets the world the Regional Ores generation will effect.
+**Description:** Sets the world the Regional Ores generation will effect. _(If, for some odd reason, your world name is composed of multiple words seperated with a space, you will need to encapsulate the world name with speech marks. For instance, "a world". To my knowledge, it shouldn't normally be possible for worlds to be created like this. Just a heads-up for compatibility's sake.)_
 
 ### Util.UsePermissions
 **Value:** Boolean (true / false)
@@ -190,6 +193,37 @@ _Please note that this list is hardcoded and cannot be changed without recompili
 **Name:** The material to represent the ore distributed in the specified Regional Ores world in the Oremap. See [Bukkit Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for reference. (Should correspond to a value in Gen.Ores.ToReplace.)
 
 **Value:** Integer, _represented internally as a Byte._ (Refer to [MinecraftWiki's 1.12 Map Color Table](https://minecraft.gamepedia.com/Map_item_format#1.12_Color_Table).)
+
+### Map.Language.CurrentRegion
+
+![MapLanguage Current Region Example](https://raw.githubusercontent.com/Mr-Rockers/RegionalOres/master/wiki_content/mapLanguageCurrentRegion.png)
+
+**Value:** String
+
+**Description:** The text for the top info bar of the OreMap.
+
+This text can be colored! To change the color of the text, add `§X;` (where `X` is the color code) prior to the text you wish to change. For instance, the current region text is read internally as `"§33;Current Region:"`
+
+Due to CraftBukkit's map code, the color code is not determined using Minecraft's Chat Colors. Instead, the color is determined using Minecraft's Map Color system. (Refer to [MinecraftWiki's 1.12 Map Color Table](https://minecraft.gamepedia.com/Map_item_format#1.12_Color_Table))
+
+### Map.Language.Ores
+**Value:** List. See Map.Language.Ores.MATERIAL.
+
+**Description:** Container for Map.Language.Ores.MATERIAL. A list of names to represent ores distributed throughout the specified Regional Ores world. You can add as many of these as you require, although only ores that are registered with Gen.Ores.ToReplace will be counted. By default, Regional Ores obtains ore names using the underlying ore material names, essentially converting material names such as `REDSTONE_ORE` to `Redstone Ore`. **Setting custom names is _entirely_ optional.**
+
+### Map.Language.Ores.MATERIAL
+
+![MapLanguage Ore Name Example](https://raw.githubusercontent.com/Mr-Rockers/RegionalOres/master/wiki_content/mapLanguageOreName.png)
+
+**Name:** The material to represent the ore distributed in the specified Regional Ores world in the Oremap. See [Bukkit Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for reference. (Should correspond to a value in Gen.Ores.ToReplace.)
+
+**Value:** String
+
+**Description:** The text for the current ore in the top info bar of the OreMap.
+
+This text can be colored! To change the color of the text, add `§X;` (where `X` is the color code) prior to the text you wish to change. For instance, ore material text is read internally as `"§34;Ore Material:"`
+
+Due to CraftBukkit's map code, the color code is not determined using Minecraft's Chat Colors. Instead, the color is determined using Minecraft's Map Color system. (Refer to [MinecraftWiki's 1.12 Map Color Table](https://minecraft.gamepedia.com/Map_item_format#1.12_Color_Table))
 
 ***
 
