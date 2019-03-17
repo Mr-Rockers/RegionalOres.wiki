@@ -15,8 +15,8 @@ While most every aspect of this plugin can be altered or changed through the con
 ## Index
 
 **Utility**
+* [Util.ShutdownOnStartup](#utilshutdownonstartup)
 * [Util.GenerateRegionalOresWorld](#utilgenerateregionaloresworld)
-* [Util.SpawnInRegionalOresWorld](#utilspawninregionaloresworld)
 * [Util.UsePermissions](#utilusepermissions)
 
 **Generation**
@@ -59,19 +59,18 @@ In order to change these values without having the ore generation mismatch and c
 ***
 
 ## Utility
+### Util.ShutdownOnStartup
+**Value:** Boolean (true / false)
+
+**Description:** Simply shuts the server down before the worlds are fully loaded. This option is here to allow the config.yml to generate and to give the server owner a chance to set the Regional Ores world generation settings before the server generates the worlds.
+
 ### Util.GenerateRegionalOresWorld
 ```diff
 - Do not change after initial world generation!
 ```
-**Value:** Boolean (true / false)
+**Value:** String (World Name. If, for some odd reason, your world name is composed of multiple words seperated with a space, you will need to encapsulate the world name with speech marks. For instance, "a world". To my knowledge, it shouldn't normally be possible for worlds to be created like this. Just a heads-up for compatibility's sake.)
 
-**Description:** If enabled, the plugin will generate a custom Regional Ores world instead of affecting the default overworld.
-
-### Util.SpawnInRegionalOresWorld
-**Value:** Boolean (true / false)
-
-**Description:** If enabled, the player will automatically spawn in the custom Regional Ores world instead of the overworld. Only works if `Util.GenerateRegionalOresWorld` is true.
-
+**Description:** Sets the world the Regional Ores generation will effect.
 
 ### Util.UsePermissions
 **Value:** Boolean (true / false)
