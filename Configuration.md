@@ -14,12 +14,12 @@ While most every aspect of this plugin can be altered or changed through the con
 
 ## Index
 
-**Utility**
+**[Utility](#utility)**
 * [Util.ShutdownOnStartup](#utilshutdownonstartup)
 * [Util.GenerateRegionalOresWorld](#utilgenerateregionaloresworld)
 * [Util.UsePermissions](#utilusepermissions)
 
-**Generation**
+**[Generation](#generation)**
 * [Gen.Seed](#genseed)
 * [Gen.Scale](#genscale)
 * [Gen.Ores.ToRemove](#genorestoremove)
@@ -27,7 +27,7 @@ While most every aspect of this plugin can be altered or changed through the con
 * [Gen.Ores.ToReplace](#genorestoreplace)
 * [Gen.Ores.ToReplace.MATERIAL](#genorestoreplacematerial)
 
-**Oremap**
+**[Oremap](#oremap)**
 * [Map.Scale](#mapscale)
 * [Map.Color](#mapcolor)
 * [Map.Color.Infobox](#mapcolorinfobox)
