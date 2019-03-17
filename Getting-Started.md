@@ -8,7 +8,7 @@
 </tr>
 </table>
 
-### Note: Regional Ores will *not* generate in preloaded chunks. If you are loading into a pre-existing world, Regional Ores will continue to generate in only *new* chunks, but the ore map will not display which chunks are and are not affected as it is operated seperately to the chunk system. Feel free to report this [as a bug](https://github.com/Mr-Rockers/RegionalOres/issues) if this is a poignant issue.
+### Note: Regional Ores will *not* generate in preloaded chunks. If you are loading into a pre-existing world, Regional Ores will continue to generate in only *new* chunks, but the ore map will not display which chunks are and are not affected as it is operated seperately to the chunk system. Feel free to report this [as a bug](https://github.com/Mr-Rockers/RegionalOres/issues) if this proves to be a poignant issue.
 
 ***
 
