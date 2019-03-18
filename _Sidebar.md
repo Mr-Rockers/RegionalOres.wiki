@@ -14,6 +14,6 @@ ___
 
 [Commands / Permissions]()
 
-[Roadmap]()
+[Roadmap](https://github.com/Mr-Rockers/RegionalOres/projects/1)
 
 [Report a Bug](https://github.com/Mr-Rockers/RegionalOres/issues)
