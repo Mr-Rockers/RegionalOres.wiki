@@ -42,19 +42,58 @@ For most, the default settings will be fine. However, you might find that you wa
 Here, I will give a basic rundown of what I believe to be the most commonly altered values. For more detailed information, please visit the [configuration section of this wiki](https://github.com/Mr-Rockers/RegionalOres/wiki/Configuration).
 
 Regional Ores generation works in two stages.
-1. Find which materials should be removed.
-2. Replace the removed materials.
+1. [Find which materials should be removed.](#removing-ores)
+2. [Replace the removed materials.](#replacing-ores)
 
+***
 
 ### Removing Ores
 Deciding which ores should be removed is one of the easiest things to do when configuring Regional Ores.
-The config is automatically set to remove Coal, Iron, Gold, Lapis and Redstone Ores and automatically doesn't remove anything else. You should see that Diamonds and Emeralds are marked as `false` meaning that they are **not** removed. You can set any of the values as being either `true` or `false` and they will be either included or excluded from Regional Ores for removal. This is good in the instance that you determine Minecraft's default generation to be suitable enough for that specific ore. For instance, I assumed that Diamonds and Emeralds shouldn't be affected by this generation.
+The config is set to automatically remove _Coal, Iron, Gold, Lapis and Redstone Ores_ and doesn't remove anything else. You should see that Diamonds and Emeralds are marked as `false` meaning that they are **not** removed. You can set any of the values as being either `true` or `false` and they will be either included or excluded from Regional Ores for removal. This is good in the instance that you determine Minecraft's default generation to be suitable enough for that specific ore; I presumed that most server owners would not want Diamonds and Emeralds to be affected by this generation.
 
-**Note: This does not add ores to the ore pool to be redistributed! It simply removed that ore from the generation _to be replaced_ by Regional Ores.**
+**Note: This does not add ores to the ore pool to be redistributed! It simply marks that ore from the vanilla generation _to be replaced_ by Regional Ores.**
 
-While I wouldn't recommend it, you \*can\* set more materials to be removed if you desire. See [Gen.Ores.ToRemove](https://github.com/Mr-Rockers/RegionalOres/wiki/Configuration#genorestoremove) in the configuration page for more details.
+While I wouldn't recommend it, you \*can\* set more materials to be removed if you desire. See [Gen.Ores.ToRemove](https://github.com/Mr-Rockers/RegionalOres/wiki/Configuration#genorestoremove) in the configuration page for more details. On the configuration page, it contains a blacklist of materials that can be removed.
 
-Just as an example, here is what happens when you add `OAK_LEAVES: true` to `Gen.Ores.ToRemove`:
+Just for a bit of a fun example, here is what happens when you add `OAK_LEAVES: true` to `Gen.Ores.ToRemove`:
 
 ![Oak Leaves Game Screenshot](https://raw.githubusercontent.com/Mr-Rockers/RegionalOres/master/wiki_content/Screenshot_3.png)
 > And they say money doesn't grow on trees...
+
+***
+
+### Replacing Ores
+In order to replace ores, or add ores to the ore pool, a few steps must be carried out. You must:
+
+1. [Add ores to the generator.](#adding-ores-to-the-generator)
+2. Set the ore's color for the oremap.
+3. (_Optional_) Set the ore's name for the oremap.
+
+#### Adding ores to the generator
+Just like removing ores to be replaced by the ore pool, materials can be added or removed  under `Gen.Ores.ToReplace`.
+
+The config is set to automatically add _Coal, Iron, Gold, Lapis, Redstone, and Nether Quartz Ores_ to the ore pool. You might notice that each ore has a number associated with it, such as `COAL_ORE: 30`. This numerical value represents that ore's precedence and essentially means how frequently it appears. With that in mind, notice how both Diamond Ore and Emerald Ore have been set to `0`. This means that it will never show up in the world, and it won't even get registered into the ore pool. I wrote [a little article about it](https://github.com/Mr-Rockers/RegionalOres/wiki/Configuration#calculating-ore-precedence) on the configuration page. This article is split into various stages, becoming more complex as it progresses. If you can't be bothered to read it (I don't blame you) here's a quick exerpt:
+
+> Ore Precedence is, _for the sake of simplifying things_, the percentage frequency that an ore will appear.
+>
+> The bigger the number, the more it will appear (when compared to the rest of the numbers.)
+>
+> On the flip side, the smaller the number, the less it will appear (when compared to the rest of the numbers.)
+> Any number equal to or below zero will discount that ore from being added to the ore pool.
+>
+> For instance:
+> ```yaml
+>   ToReplace:
+>     REDSTONE_ORE: 2
+>     IRON_ORE: 5
+>     COAL_ORE: 50
+>     GOLD_ORE: 1
+> ```
+>
+> As the material COAL_ORE is _significantly_ greater than the other materials, it will spawn in _significantly_ greater quantities.
+
+Another ridiculous example, I added `DIAMOND_BLOCK: 30` to the default generated `Gen.Ores.ToReplace` values:
+
+![Diamond Block Game Screenshot](https://raw.githubusercontent.com/Mr-Rockers/RegionalOres/master/wiki_content/Screenshot_4.png)
+
+Again, more information can be found [on the configuration page](https://github.com/Mr-Rockers/RegionalOres/wiki/Configuration#genorestoreplace).
