@@ -29,7 +29,7 @@ Assuming you have placed the plugin in the `server/plugins/` folder and everythi
 
 In the same location where the plugin was placed, a new folder should appear as `RegionalOres/`. Inside of this directory, a file by the name of `config.yml` should be present.
 
-> Now you should assess what you want Regional Ores to do with your server. This takes a little experimentation, and you might find that the default values work for you. However, deciding what you want _before hand_ is essential, as it allows you to think clearly about what you need to do.
+> Now you should assess what you want Regional Ores to do with your server. This takes a little experimentation, and you might find that the default values work for you. However, deciding what you want _before hand_ is essential, as it allows you to think clearly about what you need to do. **Please note that the default values might be 
 
 ***
 
@@ -41,9 +41,12 @@ For most, the default settings will be fine. However, you might find that you wa
 
 Here, I will give a basic rundown of what I believe to be the most commonly altered values. For more detailed information, please visit the [configuration section of this wiki](https://github.com/Mr-Rockers/RegionalOres/wiki/Configuration).
 
-Regional Ores generation works in two stages.
+Regional Ores generation works in three stages.
 1. [Find which materials should be removed.](#removing-ores)
 2. [Replace the removed materials.](#replacing-ores)
+3. [Set the ore scales.](#scaling-ores)
+
+> I recommend saving a copy of `config.yml` once you have finished making your changes, especially if you make drastic changes from the default values.
 
 ***
 
@@ -66,8 +69,8 @@ Just for a bit of a fun example, here is what happens when you add `OAK_LEAVES: 
 In order to replace ores, or add ores to the ore pool, a few steps must be carried out. You must:
 
 1. [Add ores to the generator.](#adding-ores-to-the-generator)
-2. Set the ore's color for the oremap.
-3. (_Optional_) Set the ore's name for the oremap.
+2. [Set the ore's color for the oremap.](#setting-ore-colors)
+3. (_Optional_) [Set the ore's name for the oremap.](#setting-ore-names)
 
 #### Adding ores to the generator
 Just like removing ores to be replaced by the ore pool, materials can be added or removed  under `Gen.Ores.ToReplace`.
@@ -97,3 +100,39 @@ Another ridiculous example, I added `DIAMOND_BLOCK: 30` to the default generated
 ![Diamond Block Game Screenshot](https://raw.githubusercontent.com/Mr-Rockers/RegionalOres/master/wiki_content/Screenshot_4.png)
 
 Again, more information can be found [on the configuration page](https://github.com/Mr-Rockers/RegionalOres/wiki/Configuration#genorestoreplace).
+
+#### Setting Ore Colors
+Setting the colors of ores for the ore map is incredibly easy. First of all, you'll need a reference for the colors. For any color involving the oremaps (including text), Minecraft _Map Colors_ need to be referenced, as opposed to the common Minecraft Chat Color codes. A color table for 1.12 onwards can be found [here](https://minecraft.gamepedia.com/Map_item_format#1.12_Color_Table).
+
+You can alter any of the pre-existing ore colors or add your own for any custom ore materials you add. These values are listed under `Map.Color.Ores`. It's a fairly similar process as the previous point of adding / altering values from `Gen.Ores.ToReplace` except the numerical value you enter is _not_ the ore precedence, but the referenced _Map Color_ from the aforementioned color table.
+
+_If you fail to add or set a suitable map color, a horrifically-out-of-place pink color will be set in its place._
+
+#### Setting Ore Names
+> Setting ore names is entirely optional.
+
+Lastly, you are able to set custom ore names in a similar way that you can set custom ore colors. These changes _do not_ affect the block's name in the world in anyway whatsoever. However, it _does_ change the name that appears at the top of the map. This is great for servers operating in a language other than English, as you can add custom translations in as you see fit.
+
+For more information, see [Map.Language.Ores](https://github.com/Mr-Rockers/RegionalOres/wiki/Configuration#maplanguageores).
+
+***
+
+### Scaling Ores
+In Regional Ores, there are two scales that you should keep an eye on. They determine how big / spread out the ores appear in the map and the world.
+
+1. [Generator Scale](#generator-scaling)
+2. [Map Scale](#map-scaling)
+
+#### Generator Scaling
+This scale is slightly arbitrary in nature but it essentially alters how widely the ores are dispersed in the world. Regional Ores determines what ore should be emplaced in the world by **dividing** a potential ore's `x` and `z` positional values by this scale and pushing it through Minecraft's terrain _Simplex_ noise generator.
+
+It's quite confusing, but essentially: the larger the scale, the closer together the ores will be placed in the world. I recommend that you alter the _Map Scale_ to accomodate it, otherwise your `/oremap` may _appear_ to be functioning incorrectly.
+
+> A good rule to follow is that whenever you half your generator scale, you half your map scale. That way, the map will remain the same visually, but will represent a more condensed space. Likewise for whenever you double your map scale, or apply any multiplication/division for that matter.
+
+#### Map Scaling
+This scale simply represents how many blocks each pixel represents in the world. The default value is `20`, meaning that each pixel on the `/oremap` represents _around_ 20 blocks or so in the real world. Now, this might not sound very accurate, and this is because it isn't. This is why I implemented the infobar at the top of the `/oremap` telling you which ore region you are currently in.
+
+Basically, the larger the scale, the more "zoomed out" the `/oremap` will appear. This works ***in reverse*** to the generator's scale.
+
+> Little tidbit: Assuming the player has the permission `regionalores.oremap.advanced` enabled - and it is by default - the scale will appear \*on\* the map itself.
