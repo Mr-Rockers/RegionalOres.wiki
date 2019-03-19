@@ -79,7 +79,7 @@ In order to replace ores, or add ores to the ore pool, a few steps must be carri
 #### Adding ores to the generator
 Just like removing ores to be replaced by the ore pool, materials can be added or removed  under `Gen.Ores.ToReplace`.
 
-The config is set to automatically add _Coal, Iron, Gold, Lapis, Redstone, and Nether Quartz Ores_ to the ore pool. You might notice that each ore has a number associated with it, such as `COAL_ORE: 30`. This numerical value represents the ore's precedence and essentially means how frequently it appears. With that in mind, notice how both Diamond Ore and Emerald Ore have been set to `0`. This means that it will never show up in the world, and it won't even get registered into the ore pool. I wrote [a little article about it](https://github.com/Mr-Rockers/RegionalOres/wiki/Configuration#calculating-ore-precedence) on the configuration page. This article is split into various stages, becoming more complex as it progresses. If you can't be bothered to read it (I don't blame you) here's a quick exerpt:
+The config is set to automatically add _Coal, Iron, Gold, Lapis, Redstone, and Nether Quartz Ores_ to the ore pool. You might notice that each ore has a number associated with it, such as `COAL_ORE: 30`. This numerical value represents the ore's precedence and essentially means how frequently it appears. With that in mind, notice how both Diamond Ore and Emerald Ore have been set to `0`. This means that it will never show up in Regional Ore's generation, won't replace any ores _marked to be removed in `Gen.Ores.ToRemove`_, and won't even get registered into the ore pool. I wrote [a little article about it](https://github.com/Mr-Rockers/RegionalOres/wiki/Configuration#calculating-ore-precedence) on the configuration page. This article is split into various stages, becoming more complex as it progresses. If you can't be bothered to read it (I don't blame you) here's a quick exerpt:
 
 > Ore Precedence is, _for the sake of simplifying things_, the percentage frequency that an ore will appear.
 >
@@ -135,8 +135,12 @@ It's quite confusing, but essentially: the larger the scale, the closer together
 > A good rule to follow is that whenever you half your generator scale, you half your map scale. That way, the map will remain the same visually, but will represent a more condensed space. Likewise for whenever you double your map scale, or apply any multiplication/division for that matter.
 
 #### Map Scaling
-This scale simply represents how many blocks each pixel represents in the world. The default value is `20`, meaning that each pixel on the `/oremap` represents _around_ 20 blocks or so in the real world. Now, this might not sound very accurate, and this is because it isn't. This is why I implemented the infobar at the top of the `/oremap` telling you which ore region you are currently in.
+This scale simply represents how many blocks each pixel on the `/oremap` represents in the world. The default value is `20`, meaning that each pixel on the `/oremap` represents _around_ 20 blocks or so in the real world. Now, this might not sound very accurate, and this is because it isn't. This is why I implemented the infobar at the top of the `/oremap` telling you which ore region you are currently in.
 
 Basically, the larger the scale, the more "zoomed out" the `/oremap` will appear. This works ***in reverse*** to the generator's scale.
 
 > Little tidbit: Assuming the player has the permission `regionalores.oremap.advanced` enabled - and it is by default - the scale will appear \*on\* the map itself.
+
+***
+
+That's the basics of the `config.yml` for Regional Ores! For more configuration options, visit the [configuration page](https://github.com/Mr-Rockers/RegionalOres/wiki/Configuration). If you any questions, feel free to contact me.
