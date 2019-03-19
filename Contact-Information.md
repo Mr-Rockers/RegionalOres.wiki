@@ -16,4 +16,4 @@ On the occasion that this wiki hasn't got what you're looking for and you're a b
 
 https://dev.bukkit.org/members/onemerrymile
 
-**You may also comment on the plugin's listing on the Bukkit CurseForge. However, please check to make sure someone else hasn't asked the same question.**
+**You can also comment on the plugin's listing on the Bukkit CurseForge. However, please check to make sure someone else hasn't asked the same question.**
