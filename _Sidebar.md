@@ -8,7 +8,7 @@ ___
 # Contents
 [Main Page](https://github.com/Mr-Rockers/RegionalOres/wiki)
 
-[Getting Started](https://github.com/Mr-Rockers/RegionalOres/wiki/Getting-Started) `Read this first!`
+[Getting Started](https://github.com/Mr-Rockers/RegionalOres/wiki/Getting-Started) _Read this first!_
 
 [Configuration](https://github.com/Mr-Rockers/RegionalOres/wiki/Configuration)
 
