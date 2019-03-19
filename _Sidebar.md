@@ -17,3 +17,5 @@ ___
 [Roadmap](https://github.com/Mr-Rockers/RegionalOres/projects/1)
 
 [Report a Bug](https://github.com/Mr-Rockers/RegionalOres/issues)
+
+[Contact Me](https://github.com/Mr-Rockers/RegionalOres/wiki/Contact-Information)
