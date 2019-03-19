@@ -143,4 +143,4 @@ Basically, the larger the scale, the more "zoomed out" the `/oremap` will appear
 
 ***
 
-That's the basics of the `config.yml` for Regional Ores! For more configuration options, visit the [configuration page](https://github.com/Mr-Rockers/RegionalOres/wiki/Configuration). If you any questions, feel free to contact me.
+That's the basics of the `config.yml` for Regional Ores! For more configuration options, visit the [configuration page](https://github.com/Mr-Rockers/RegionalOres/wiki/Configuration). If you any questions, feel free to [contact me](https://github.com/Mr-Rockers/RegionalOres/wiki/Contact-Information).
