@@ -29,13 +29,17 @@ Assuming you have placed the plugin in the `server/plugins/` folder and everythi
 
 In the same location where the plugin was placed, a new folder should appear as `RegionalOres/`. Inside of this directory, a file by the name of `config.yml` should be present.
 
-> Now you should assess what you want Regional Ores to do with your server. This takes a little experimentation, and you might find that the default values work for you. However, deciding what you want _before hand_ is essential, as it allows you to think clearly about what you need to do. **Please note that the default values might be 
+**Please do not feel intimidated by the configuration. In many scenarios, specifically on medium-sized servers, the default settings will be absolutely fine!** If you are just using default settings, there is no need to continue reading from this point onwards. However, I would suggest saving a copy of `config.yml` just in-case. (It contains the generation seed. If it gets deleted, the settings will remain the same but the seed will change, causing the `/oremap` to fall out of sync with pre-existing chunks.)
+
+I can think of a lightweight resolution to this, but I won't implement it as I feel it shouldn't be necessary. However, if you find that it is an issue, [report it as a bug](https://github.com/Mr-Rockers/RegionalOres/issues). I'll be more than happy to sort it! 
 
 ***
 
 ## Basic config.yml Configuration
 
 Once you have `config.yml` open in a text editor of your preference, you will be presented with all of the configuration settings available for Regional Ores, as well as the version number and a link to the configuration section of this wiki.
+
+> Now you should assess what you want Regional Ores to do with your server. This takes a little experimentation, and you might find that the default values work for you. However, deciding what you want _before hand_ is essential, as it allows you to think clearly about what you need to do.
 
 For most, the default settings will be fine. However, you might find that you want to replace more ores that what are currently being removed at the moment, such as Diamond and Emerald ores. You might find that there is too much Gold generating, so you might want to alter the _ore precedence_ of that ore.
 
@@ -52,7 +56,7 @@ Regional Ores generation works in three stages.
 
 ### Removing Ores
 Deciding which ores should be removed is one of the easiest things to do when configuring Regional Ores.
-The config is set to automatically remove _Coal, Iron, Gold, Lapis and Redstone Ores_ and doesn't remove anything else. You should see that Diamonds and Emeralds are marked as `false` meaning that they are **not** removed. You can set any of the values as being either `true` or `false` and they will be either included or excluded from Regional Ores for removal. This is good in the instance that you determine Minecraft's default generation to be suitable enough for that specific ore; I presumed that most server owners would not want Diamonds and Emeralds to be affected by this generation.
+The config is set to automatically remove _Coal, Iron, Gold, Lapis and Redstone Ores_ and doesn't remove anything else. You should see that Diamonds and Emeralds are marked as `false` meaning that they are **not** removed. You can set any of the values as being either `true` or `false` and they will be either included or excluded from Regional Ores for removal. This is good in the instance that you determine Minecraft's default generation to be suitable enough for that specific ore; I presumed that most server owners would not want Diamonds and Emeralds to be affected by Regional Ores' generation.
 
 **Note: This does not add ores to the ore pool to be redistributed! It simply marks that ore from the vanilla generation _to be replaced_ by Regional Ores.**
 
@@ -75,7 +79,7 @@ In order to replace ores, or add ores to the ore pool, a few steps must be carri
 #### Adding ores to the generator
 Just like removing ores to be replaced by the ore pool, materials can be added or removed  under `Gen.Ores.ToReplace`.
 
-The config is set to automatically add _Coal, Iron, Gold, Lapis, Redstone, and Nether Quartz Ores_ to the ore pool. You might notice that each ore has a number associated with it, such as `COAL_ORE: 30`. This numerical value represents that ore's precedence and essentially means how frequently it appears. With that in mind, notice how both Diamond Ore and Emerald Ore have been set to `0`. This means that it will never show up in the world, and it won't even get registered into the ore pool. I wrote [a little article about it](https://github.com/Mr-Rockers/RegionalOres/wiki/Configuration#calculating-ore-precedence) on the configuration page. This article is split into various stages, becoming more complex as it progresses. If you can't be bothered to read it (I don't blame you) here's a quick exerpt:
+The config is set to automatically add _Coal, Iron, Gold, Lapis, Redstone, and Nether Quartz Ores_ to the ore pool. You might notice that each ore has a number associated with it, such as `COAL_ORE: 30`. This numerical value represents the ore's precedence and essentially means how frequently it appears. With that in mind, notice how both Diamond Ore and Emerald Ore have been set to `0`. This means that it will never show up in the world, and it won't even get registered into the ore pool. I wrote [a little article about it](https://github.com/Mr-Rockers/RegionalOres/wiki/Configuration#calculating-ore-precedence) on the configuration page. This article is split into various stages, becoming more complex as it progresses. If you can't be bothered to read it (I don't blame you) here's a quick exerpt:
 
 > Ore Precedence is, _for the sake of simplifying things_, the percentage frequency that an ore will appear.
 >
