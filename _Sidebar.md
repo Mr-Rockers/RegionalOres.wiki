@@ -12,7 +12,7 @@ ___
 
 [Configuration](https://github.com/Mr-Rockers/RegionalOres/wiki/Configuration)
 
-[Commands / Permissions]()
+[Commands & Permissions]()
 
 [Roadmap](https://github.com/Mr-Rockers/RegionalOres/projects/1)
 
